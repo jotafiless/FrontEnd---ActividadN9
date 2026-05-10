@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form OO</title>
+    <link rel="stylesheet" href="css/style6.css">
+    <script type="text/javascript" src="js/script3.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<div class="Contenedor">
+    <h1>Gestor de Miembros Pro</h1>
+</div>
+
+<body onload="loadList();">
+    <div class="Contenedor">
+    <center>
+        <form>
+            <input class="ID" type="text" id="boxId" placeholder="Ingrese su ID"><br/>
+            <input class="Nombre" type="text" id="boxName" placeholder="Ingrese su Nombre"><br/>
+            <input class="Femenino" type="radio" name="genre" value="Femenino" checked>Femenino
+            <input class="Masculino" type="radio" name="genre" value="Masculino">Masculino<br/>
+            <input class="Agmiembro" type="button" value="Agregar Miembro" name="agregar" onclick="agregarMiembro();">
+            <input class="Vermiembro" type="button" value="Ver Miembros" name="ver" onclick="verMiembroVentana();"><br/>
+            <input type="button" value="Eliminar Miembro" name="eliminar" onclick="EliminarMiembro();">
+            <input type="button" value="Actualizar Miembro" name="actualizar" onclick="ActualizarMiembro();"><br/>
+            <input type="button" value="Instrucciones de uso" name="instrucciones" onclick="Instrucciones()"><br/>
+    </div>
+    </form>
+    </center>
+    
+</body>
+</div>
+</html>
